@@ -4,11 +4,11 @@
   <p><b>Tu música. Tu estilo.</b><br/>Reproductor de música local y en streaming para Android, diseñado para ofrecer fluidez, personalización visual y sonido de alta calidad sin complicaciones.</p>
 
   <p>
-    <a href="https://github.com/DPMXOF/sonyx-android/releases/latest">
-      <img src="https://img.shields.io/github/v/release/DPMXOF/sonyx-android?style=for-the-badge&label=RELEASE&color=00B8D4&labelColor=181818" alt="Release" />
+    <a href="https://github.com/DPMXOF/SONYX/releases/latest">
+      <img src="https://img.shields.io/github/v/release/DPMXOF/SONYX?style=for-the-badge&label=RELEASE&color=00B8D4&labelColor=181818" alt="Release" />
     </a>
-    <a href="https://github.com/DPMXOF/sonyx-android/releases">
-      <img src="https://img.shields.io/github/downloads/DPMXOF/sonyx-android/total?style=for-the-badge&label=DOWNLOADS&color=22C55E&labelColor=181818" alt="Downloads" />
+    <a href="https://github.com/DPMXOF/SONYX/releases">
+      <img src="https://img.shields.io/github/downloads/DPMXOF/SONYX/total?style=for-the-badge&label=DOWNLOADS&color=22C55E&labelColor=181818" alt="Downloads" />
     </a>
     <img src="https://img.shields.io/badge/ANDROID-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=181818" alt="Android 7+" />
   </p>
@@ -49,12 +49,12 @@
 Descarga directa del APK oficial más reciente, listo para instalar:
 
 <p>
-  <a href="https://github.com/DPMXOF/sonyx-android/releases/latest/download/SONYX.apk">
+  <a href="https://github.com/DPMXOF/SONYX/releases/latest/download/SONYX.apk">
     <img src="https://img.shields.io/badge/DESCARGA_DIRECTA-SONYX.apk-181818?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Descargar SONYX APK" />
   </a>
 </p>
 
-* Historial completo de versiones disponible en [**Releases**](https://github.com/DPMXOF/sonyx-android/releases).
+* Historial completo de versiones disponible en [**Releases**](https://github.com/DPMXOF/SONYX/releases).
 
 ---
 
